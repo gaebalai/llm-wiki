@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# 빌드 임시 폴더 (build-skill.sh가 생성 후 삭제하지만 안전망)
+.build/
